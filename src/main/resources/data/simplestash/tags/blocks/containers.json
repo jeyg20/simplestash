@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "#forge:chests",
+    "#forge:barrels",
+    { "id": "#c:chests", "required": false },
+    { "id": "#c:barrels", "required": false }
+  ]
+}
